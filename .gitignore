@@ -1,0 +1,96 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# ===================================================================
+# Standard Java & Maven
+# ===================================================================
+
+# Compiled class files and packages
+/target/
+*.jar
+*.war
+*.ear
+
+# Log files
+*.log
+
+# Maven build files
+.mvn/
+mvnw
+mvnw.cmd
+
+# ===================================================================
+# IDE specific files
+# ===================================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+.nb-gradle/
+
+# ===================================================================
+# Operating System files
+# ===================================================================
+.DS_Store
+Thumbs.db
+
+# ===================================================================
+# Project-specific files
+# ===================================================================
+
+# The output file from our web crawler
+crawled_data.txt
+
+# Environment variables file (contains secrets)
+.env
+
+# Crash dump files
+hs_err_pid*
+replay_pid*
+
